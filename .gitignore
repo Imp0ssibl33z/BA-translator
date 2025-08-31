@@ -1,0 +1,45 @@
+# Generated FlatBuffers modules
+FlatData/
+MX/
+generated_schema.fbs
+
+# Database and data files
+ExcelDB.db
+ExcelDB.db.bak
+types.cs
+repository_map.json
+
+# Translation files
+translations*.json
+translations*.csv
+
+# FlatBuffers compiler
+flatc.exe
+flatc
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.env
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*~
